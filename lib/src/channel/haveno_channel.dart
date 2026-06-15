@@ -157,7 +157,7 @@ class HavenoChannel {
       } catch (e) {
         // Handle connection failure
         print("Failed to make an initial connection: $e");
-        print("We used the following details... HOST: $_host PORT: $_port PASSWORD: $_password");
+        print("We used the following details... HOST: $_host PORT: $_port");
         success = false;
       }
 
